@@ -5,7 +5,9 @@ Certificate:
 
 **Certificate for Rennie Ramlochan, IBM Data Engineering Certificate, offered through Coursera.** 
 
-**The focus of this portfolio was to gather, improve, and complete activities related to modern data engineering and pipeline development as presented in the IBM Data Engineering Professional Certificate offered through Coursera.***
+IBM Data Engineering Professional Certificate portfolio by Rennie Ramlochan, documenting coursework, practical exercises, projects, technologies, and data engineering concepts developed through the IBM Data Engineering Professional Certificate on Coursera.
+
+This repository focuses on data engineering, database engineering, SQL, Python, ETL/ELT, data pipelines, data warehousing, business intelligence, big data, Apache Airflow, Apache Kafka, Hadoop, Apache Spark, Linux, relational databases, and NoSQL databases.
 
 ## Overview
 This repository serves as a professional portfolio documenting the completion of the **IBM Data Engineering Professional Certificate** offered through Coursera.
